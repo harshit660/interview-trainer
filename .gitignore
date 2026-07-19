@@ -1,0 +1,15 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+
+# Secrets
+.env
+.env.local
+!.env.example
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
